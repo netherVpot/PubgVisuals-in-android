@@ -1,0 +1,203 @@
+# PubgVisuals-in-android
+netherVpot
+PubgVisuals-in-android
+Repository navigation
+Code
+Issues
+Pull requests
+PubgVisuals-in-android
+/PUBG-visuals-in-android-github.zip
+netherVpot
+netherVpot
+2 months ago
+8.01 KB
+
+Code
+
+Blame
+View raw
+Copilot
+Conversation turn complete
+User message
+PUBG-visuals-in-android-github.zip
+List and define the functions and variables in this file
+
+Assistant response
+
+Thought
+
+Thinking
+I’ll inspect the archive contents first, then inventory the code symbols in the relevant source file.
+
+
+Thought and used 17 tools
+
+Download archive and list contents
+
+Web fetch: https://api.github.com/repos/netherVpot/PubgVisuals-in-android/contents
+
+Thinking
+
+Extract archive and enumerate files
+Input
+
+{
+  "command": "rm -rf /tmp/pubg-project && mkdir -p /tmp/pubg-project && unzip -q /tmp/pubg.zip -d /tmp/pubg-project && find /tmp/pubg-project -type f | sort",
+  "description": "Extract archive and enumerate files"
+}
+Output
+
+/tmp/pubg-project/PUBG-visuals-in-android/.github/workflows/build.yml
+/tmp/pubg-project/PUBG-visuals-in-android/README.md
+/tmp/pubg-project/PUBG-visuals-in-android/app/build.gradle
+/tmp/pubg-project/PUBG-visuals-in-android/app/src/main/AndroidManifest.xml
+/tmp/pubg-project/PUBG-visuals-in-android/app/src/main/java/com/pubgvisuals/FPSOverlay.java
+/tmp/pubg-project/PUBG-visuals-in-android/app/src/main/java/com/pubgvisuals/FilterService.java
+/tmp/pubg-project/PUBG-visuals-in-android/app/src/main/java/com/pubgvisuals/MainActivity.java
+/tmp/pubg-project/PUBG-visuals-in-android/app/src/main/java/com/pubgvisuals/SettingsActivity.java
+/tmp/pubg-project/PUBG-visuals-in-android/app/src/main/res/layout/activity_main.xml
+/tmp/pubg-project/PUBG-visuals-in-android/app/src/main/res/layout/activity_settings.xml
+/tmp/pubg-project/PUBG-visuals-in-android/app/src/main/res/values/strings.xml
+/tmp/pubg-project/PUBG-visuals-in-android/build.gradle
+/tmp/pubg-project/PUBG-visuals-in-android/gradle.properties
+/tmp/pubg-project/PUBG-visuals-in-android/settings.gradle
+<shellId: 1 completed with exit code 0>
+
+View pubg-project/PUBG-visuals-in-android/app/src/main/java/com/pubgvisuals/FPSOverlay.java
+
+View pubg-project/PUBG-visuals-in-android/app/src/main/java/com/pubgvisuals/FilterService.java
+
+View pubg-project/PUBG-visuals-in-android/app/src/main/java/com/pubgvisuals/MainActivity.java
+
+View pubg-project/PUBG-visuals-in-android/app/src/main/java/com/pubgvisuals/SettingsActivity.java
+
+View pubg-project/PUBG-visuals-in-android/app/src/main/AndroidManifest.xml
+
+View pubg-project/PUBG-visuals-in-android/app/src/main/res/layout/activity_main.xml
+
+View pubg-project/PUBG-visuals-in-android/app/src/main/res/layout/activity_settings.xml
+
+View pubg-project/PUBG-visuals-in-android/app/build.gradle
+
+View pubg-project/PUBG-visuals-in-android/gradle.properties
+
+View pubg-project/PUBG-visuals-in-android/settings.gradle
+
+View pubg-project/PUBG-visuals-in-android/app/src/main/res/values/strings.xml
+
+View pubg-project/PUBG-visuals-in-android/.github/workflows/build.yml
+
+View pubg-project/PUBG-visuals-in-android/build.gradle
+
+View pubg-project/PUBG-visuals-in-android/README.md
+Input
+
+{
+  "path": "/tmp/pubg-project/PUBG-visuals-in-android/README.md"
+}
+Output
+
+
+diff --git a/tmp/pubg-project/PUBG-visuals-in-android/README.md b/tmp/pubg-project/PUBG-visuals-in-android/README.md
+index 0000000..0000000 100644
+--- a/tmp/pubg-project/PUBG-visuals-in-android/README.md
++++ b/tmp/pubg-project/PUBG-visuals-in-android/README.md
+@@ -1,32 +1,32 @@
+ # PUBG Visuals in Android
+ 
+ Приложение-фильтр для игр с визуальными эффектами.
+ 
+ ## Функции
+ - Подсветка противников с выбором цвета
+ - Настройка соотношения сторон (16:9, 18:9, 19.5:9, 21:9, 4:3)
+ - Кастомный цвет контейнеров
+ - FPS-индикатор
+ - Косметические фильтры (неон, ретро, киберпанк)
+ 
+ ## Сборка APK на GitHub
+ 
+ 1. Форкни этот репозиторий
+ 2. Перейди во вкладку **Actions**
+ 3. Выбери **Build APK**
+ 4. Нажми **Run workflow**
+ 5. Дождись окончания (2-3 минуты)
+ 6. Скачай APK из артефактов
+ 
+ ## Установка
+ 1. Скачай `app-debug.apk`
+ 2. Разреши установку из неизвестных источников
+ 3. Установи APK
+ 4. Выдай разрешение "Отображение поверх других приложений"
+ 
+ ## Использование
+ 1. Открой приложение
+ 2. Настрой фильтры
+ 3. Нажми "Запустить фильтр"
+ 4. Открой игру
+ 
+PUBG-visuals-in-android-github.zip
+netherVpot/PubgVisuals-in-android
+
+Thought
+The supplied file is a ZIP archive containing 14 files: 4 Java classes, Android manifests/layouts/resources, Gradle configuration, README, and a GitHub Actions workflow.
+
+FPSOverlay.java
+Variables
+
+paint: Paint — text style used to render FPS.
+lastTime: long — timestamp of the previous FPS calculation.
+frames: int — frames counted during the current second.
+fps: int — most recently calculated FPS value.
+Functions
+
+FPSOverlay(Context context) — initializes the view and green 40px FPS text.
+onDraw(Canvas canvas) — counts frames, recalculates FPS once per second, draws “fps FPS,” and requests another redraw.
+FilterService.java
+Variables
+
+windowManager: WindowManager — manages the system overlay view.
+overlayView: LinearLayout — fullscreen translucent filter layer.
+prefs: SharedPreferences — provides persisted filter settings.
+color: int — configured filter color.
+opacity: int — filter opacity percentage.
+type: int — Android overlay-window type.
+params: WindowManager.LayoutParams — overlay size, type, and touch behavior.
+alpha: int — opacity converted from 0–100 to 0–255.
+Functions
+
+onCreate() — initializes the window manager and creates the overlay.
+createOverlay() — reads settings, builds the fullscreen overlay, and adds it to the window.
+adjustAlpha(int color, int opacity) — converts an opacity percentage into an ARGB alpha value.
+onDestroy() — removes the overlay when the service stops.
+onBind(Intent intent) — returns null because this service does not support binding.
+MainActivity.java
+Variables
+
+btnStart: Button — starts overlay permission/service handling.
+btnSettings: Button — opens SettingsActivity.
+intent: Intent — opens Android overlay-permission settings or SettingsActivity.
+Functions
+
+onCreate(Bundle savedInstanceState) — initializes the UI and button listeners.
+checkOverlayPermission() — requests overlay permission when missing; otherwise starts FilterService.
+SettingsActivity.java
+Variables
+
+prefs: SharedPreferences — stores settings under the "settings" preference file.
+opacityBar: SeekBar — opacity control.
+colorSpinner: Spinner — color selection control.
+ratioSpinner: Spinner — screen-ratio selection control.
+colors: String[] — red, orange, yellow, green, blue, and violet labels.
+ratios: String[] — 16:9, 18:9, 19.5:9, 21:9, and 4:3.
+colorAdapter: ArrayAdapter<String> — adapter for color choices.
+ratioAdapter: ArrayAdapter<String> — adapter for ratio choices.
+seekBar: SeekBar — seek bar supplied by the change callback.
+progress: int — new opacity percentage.
+fromUser: boolean — whether the user initiated the change.
+Functions
+
+onCreate(Bundle savedInstanceState) — initializes preference storage, controls, and adapters.
+onProgressChanged(SeekBar seekBar, int progress, boolean fromUser) — persists the selected opacity.
+onStartTrackingTouch(SeekBar seekBar) — no-op callback.
+onStopTrackingTouch(SeekBar seekBar) — no-op callback.
+The settings screen defines style_spinner, but SettingsActivity does not reference or configure it. Likewise, color and ratio selections are currently displayed but not persisted.
